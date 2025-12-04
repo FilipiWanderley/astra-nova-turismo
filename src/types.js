@@ -1,0 +1,6 @@
+export const Page = {
+  HOME: 'HOME',
+  DESTINATIONS: 'DESTINATIONS',
+  SPECS: 'SPECS',
+  CONTACT: 'CONTACT'
+};
